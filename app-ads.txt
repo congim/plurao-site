@@ -1,0 +1,4 @@
+# Authorized Digital Sellers for plurao.com
+# When you integrate AdMob or another ad network in the future, replace the example line below
+# with the exact entry provided by your ad network console:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
